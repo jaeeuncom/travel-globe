@@ -1,4 +1,4 @@
-  import { Canvas } from "@react-three/fiber";
+import { Canvas } from "@react-three/fiber";
 import { OrbitControls } from "@react-three/drei";
 
 function Globe() {
@@ -12,7 +12,7 @@ function Globe() {
 
 function App() {
   return (
-    <div style={{ width: "100vw", height: "100vh" }}>
+    <div style={{ width: "100vw", height: "100vh", background: "#f7f7f7" }}>
       <Canvas camera={{ position: [0, 0, 4] }}>
         <ambientLight intensity={1.5} />
         <Globe />
